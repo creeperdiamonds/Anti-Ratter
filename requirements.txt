@@ -1,0 +1,14 @@
+# ANTRATTER — Python dependencies
+# Core (required)
+psutil>=5.9.0          # Process, network, and system monitoring
+
+# Optional — install for richer detection
+pefile>=2023.2.7       # PE header analysis (Windows EXE/DLL inspection)
+watchdog>=3.0.0        # Real-time file system monitoring
+
+# Notifications (install one per platform)
+# macOS  → no extra package needed (uses osascript)
+# Linux  → install libnotify-bin  (apt/dnf: notify-send)
+# Windows → uncomment one of:
+# win10toast>=0.9      # Windows 10/11 toast notifications
+# plyer>=2.1.0         # Cross-platform notification fallback
